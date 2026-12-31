@@ -1,1 +1,50 @@
 FULL STACK WEB DEVELOPMENT WITH AI
+Web Development :
+    Creating Websites and Web applications.
+    Involves frontend , backend and databases
+Types of Web Development:
+Frontend Development
+Backend Development
+Full Stack Development
+
+Pillars Of Web Development
+
+Front End (Client Side) : User Interaction ( search , Display)
+
+Backend(Server Side) :
+        Server : Request and response.
+Database :
+         Data Stores in it.
+Frontend :
+Frontend Development focuses on building the user interface and user experience of a website or web application. It involves everything a user interacts directly, including layout, design, animations and responsiveness.
+
+Technologies & Tools:
+HTML : Structure of web page
+CSS : Styling and layout(Bootstrap, Tailwind CSS)
+Java Script : Interactivity  (React.js , Vue.js, Angular)
+
+Key Responsibilities:
+ Responsive design and accessibility
+Optimizing Performance.
+
+Backend :
+Backend Development refers to the server-side  logic and database management that power a web application .It handles business logic , data storage, and communication between the frontend and the database.
+
+Technologies & Tools:
+Programming language :JavaScript ,Python ,PHP ,Java 
+Web Frameworks : Express.js , Ruby On Rails
+APIs : Rest , GraphQL
+
+Key Responsibilities:
+Server-side logic and database interactions
+User Authentication and authorization
+
+Database: 
+A database is an organized collection of data that allows users to store, retrieve, manage and manipulate information efficiently. It is used to keep data Structured and accessible for applications, websites and various systems.
+
+Types of databases:
+SQL(MYSQL)
+NoSQL (MongoDB, Firebase)
+Key Responsibilities:
+CRUD( Create, Read ,Update , Delete)
+Database optimization and indexing
